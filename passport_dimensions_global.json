@@ -1,0 +1,133 @@
+{
+  "updated": "2026-12",
+  "specs": [
+    {
+      "country": "United States",
+      "mm": [
+        51,
+        51
+      ],
+      "in": [
+        2.0,
+        2.0
+      ],
+      "px_300dpi": [
+        600,
+        600
+      ],
+      "bg": "white"
+    },
+    {
+      "country": "Canada",
+      "mm": [
+        50,
+        70
+      ],
+      "in": [
+        1.97,
+        2.76
+      ],
+      "px_300dpi": [
+        591,
+        827
+      ],
+      "bg": "white"
+    },
+    {
+      "country": "United Kingdom",
+      "mm": [
+        35,
+        45
+      ],
+      "in": [
+        1.38,
+        1.77
+      ],
+      "px_300dpi": [
+        413,
+        531
+      ],
+      "bg": "light grey"
+    },
+    {
+      "country": "Schengen / EU",
+      "mm": [
+        35,
+        45
+      ],
+      "in": [
+        1.38,
+        1.77
+      ],
+      "px_300dpi": [
+        413,
+        531
+      ],
+      "bg": "light grey"
+    },
+    {
+      "country": "Malaysia",
+      "mm": [
+        35,
+        50
+      ],
+      "in": [
+        1.38,
+        1.97
+      ],
+      "px_300dpi": [
+        413,
+        591
+      ],
+      "bg": "white"
+    },
+    {
+      "country": "Singapore",
+      "mm": [
+        35,
+        45
+      ],
+      "in": [
+        1.38,
+        1.77
+      ],
+      "px_300dpi": [
+        413,
+        531
+      ],
+      "bg": "white"
+    },
+    {
+      "country": "Australia",
+      "mm": [
+        35,
+        45
+      ],
+      "in": [
+        1.38,
+        1.77
+      ],
+      "px_300dpi": [
+        413,
+        531
+      ],
+      "bg": "white or light grey"
+    },
+    {
+      "country": "Japan",
+      "mm": [
+        35,
+        45
+      ],
+      "in": [
+        1.38,
+        1.77
+      ],
+      "px_300dpi": [
+        413,
+        531
+      ],
+      "bg": "white"
+    }
+  ]
+}
